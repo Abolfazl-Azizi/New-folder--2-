@@ -51,5 +51,5 @@ def audio_to_text_google_fa(file_path, output_file="output.txt", chunk_duration=
 
 
 if __name__ == "__main__":
-    file_path = "3.m4a"  # مسیر فایل M4A طولانی
+    file_path = "audio.m4a"  # مسیر فایل M4A طولانی
     audio_to_text_google_fa(file_path)
